@@ -1,0 +1,1134 @@
+{
+  "users": [
+    {
+      "id": "u_admin",
+      "name": "Dr. Mira Sharma",
+      "fullName": "Dr. Mira Sharma",
+      "email": "admin@nextgen.edu",
+      "passwordHash": "43fa07cd1a307c301395dc22d2e93dce:c4c00b22dbf25dae562473e354aafb590056c322f9cf96d44e6e2ca36fd5cbfcb485eb812432c6f510b0d067f9f7af00bad9b050f6c2b7427b9f3670e36e0d42",
+      "role": "admin",
+      "avatarHue": 188,
+      "enrolled": true,
+      "faceEnrolled": true,
+      "faceTemplate": "admin-template",
+      "createdAt": "2026-12-15T09:34:24.271Z"
+    },
+    {
+      "id": "u_teacher",
+      "name": "Prof. Arjun Mehta",
+      "fullName": "Prof. Arjun Mehta",
+      "email": "teacher@nextgen.edu",
+      "passwordHash": "499ad09df7b2a87ab2177fdb828c1026:abbc05aede4250ad7e4e26cdbe189cfddd264c74490bbd32f781e618927d1e045787bf15e39d38da94b4b01a5ad7c630e4c75777903596fea1ce350774772e79",
+      "role": "teacher",
+      "avatarHue": 262,
+      "enrolled": true,
+      "faceEnrolled": true,
+      "faceTemplate": "teacher-template",
+      "createdAt": "2026-12-15T09:34:24.271Z"
+    },
+    {
+      "id": "u_aisha",
+      "name": "Aisha Khan",
+      "fullName": "Aisha Khan",
+      "email": "aisha@nextgen.edu",
+      "passwordHash": "a237f0a4d10b186648c19b6213c8647c:38907ca5bde44e8716a9f5b1c59a3288199018ee80663bd8d27078e5c267d4d0472bc7b864ac861cf272294878a69b5c26c590b81eb4201472e76c580b8d80ad",
+      "role": "student",
+      "studentId": "NG-2026-001",
+      "avatarHue": 24,
+      "enrolled": true,
+      "faceEnrolled": true,
+      "faceTemplate": "aisha-template",
+      "createdAt": "2026-12-15T09:34:24.271Z"
+    },
+    {
+      "id": "u_rohan",
+      "name": "Rohan Patel",
+      "fullName": "Rohan Patel",
+      "email": "rohan@nextgen.edu",
+      "passwordHash": "e434199ac877cf5af1d2de7c2b517545:7a2ce33b7644dde0c04eb67334640699e14137d9c8df735f5321e743541336960a6db09519b34c784cc701bb17b734be29593acd26058e593c014f4032021117",
+      "role": "student",
+      "studentId": "NG-2026-002",
+      "avatarHue": 150,
+      "enrolled": true,
+      "faceEnrolled": true,
+      "faceTemplate": "rohan-template",
+      "createdAt": "2026-12-15T09:34:24.271Z"
+    },
+    {
+      "id": "u_sneha",
+      "name": "Sneha Reddy",
+      "fullName": "Sneha Reddy",
+      "email": "sneha@nextgen.edu",
+      "passwordHash": "042f340bb8d1ee7da68398b1f36eff28:2f20af8088cc074cc4e7a07cf949d5c63359187eb5ab43726b2f8f1104212eb2b0fb855722de49468370e3e92b744b6091a3b51c77ca7b0677089060ff139aa8",
+      "role": "student",
+      "studentId": "NG-2026-003",
+      "avatarHue": 330,
+      "enrolled": true,
+      "faceEnrolled": true,
+      "faceTemplate": "sneha-template",
+      "createdAt": "2026-12-15T09:34:24.271Z"
+    },
+    {
+      "id": "u_kabir",
+      "name": "Kabir Singh",
+      "fullName": "Kabir Singh",
+      "email": "kabir@nextgen.edu",
+      "passwordHash": "07401d35ff58a9c99327ae0fd72f0eed:f4227dd2d94ba4bba7424b3e8a23e14ab75bc70dfcef7ef73146db707e478c8688d632dc0d3d505c7d70b248325cd9c3147db6020baa0e7bdd847e7086c33685",
+      "role": "student",
+      "studentId": "NG-2026-004",
+      "avatarHue": 200,
+      "enrolled": true,
+      "faceEnrolled": false,
+      "faceTemplate": null,
+      "createdAt": "2026-12-15T09:34:24.271Z"
+    },
+    {
+      "id": "u_diya",
+      "name": "Diya Nair",
+      "fullName": "Diya Nair",
+      "email": "diya@nextgen.edu",
+      "passwordHash": "0ca0b52ef1c37565f29346f8fafa8296:bed5533b150db720d905e79a25fd951f711ed91a9aca4d63ca0a6f700ff7a890a79c2df13d04c4aa39431d03590aa08580fe446d7fd58463ddf9205aa9118cef",
+      "role": "student",
+      "studentId": "NG-2026-005",
+      "avatarHue": 48,
+      "enrolled": true,
+      "faceEnrolled": true,
+      "faceTemplate": "diya-template",
+      "createdAt": "2026-12-15T09:34:24.271Z"
+    },
+    {
+      "id": "u_vikram",
+      "name": "Vikram Joshi",
+      "fullName": "Vikram Joshi",
+      "email": "vikram@nextgen.edu",
+      "passwordHash": "1bfda13ec098369cf2f11d6fbabf62e9:d147d47a5d9da5ba61e029217b58650a75582ec2b5a340d97f574cd7c0b632cca319c62ea6e4ea2108d40cc4c9de65eccd3447b1cece1201a02c271ef50cc270",
+      "role": "student",
+      "studentId": "NG-2026-006",
+      "avatarHue": 280,
+      "enrolled": true,
+      "faceEnrolled": true,
+      "faceTemplate": "vikram-template",
+      "createdAt": "2026-12-15T09:34:24.271Z"
+    },
+    {
+      "id": "u_pending",
+      "name": "Priya Verma",
+      "fullName": "Priya Verma",
+      "email": "priya@nextgen.edu",
+      "passwordHash": "05cf242f1c20c77e234c964509689a6c:974561b65534bbe6c1b52e7316550b71f9cc92556580f5a7bde94d524e6a4aac8961a01c7bb81801717bf12f8f97b05df455b36d6d49e964f7487533cb556e78",
+      "role": "student",
+      "studentId": "NG-2026-007",
+      "avatarHue": 170,
+      "enrolled": true,
+      "faceEnrolled": false,
+      "faceTemplate": null,
+      "createdAt": "2026-12-15T09:34:24.271Z"
+    },
+    {
+      "id": "u_09e586e4bae7",
+      "name": "sravan",
+      "fullName": "sravan",
+      "email": "sravan@gmail.com",
+      "passwordHash": "9613ebf40b749af5faa6b9e037583e28:216b5ca4cdf8195c947a48a532f73ff56daa035c6274ec865542ff5e8950ae6ec5cd3e22d3974c0bbb6e497f9d09ac42063d016ecc933ea72bc6751893ada209",
+      "role": "student",
+      "studentId": "NG-2026-008",
+      "avatarHue": 120,
+      "enrolled": true,
+      "faceEnrolled": false,
+      "faceTemplate": null,
+      "createdAt": "2026-12-16T06:12:11.132Z"
+    },
+    {
+      "id": "u_6b88cfb52535",
+      "name": "t5tdddftrf",
+      "fullName": "t5tdddftrf",
+      "email": "you@mail.edu",
+      "passwordHash": "9973da0214dc6bf224fb02d2f726f420:c8b9d1b3f3758a9f738e8cbcf749bc600eacdd61b6468c86423911d4624bb5ac0b2dc623f2f4c2c0e5d5a42879f23ce34e352c22726b42ff2293e3c4f55e9fe9",
+      "role": "student",
+      "studentId": "NG-2026-009",
+      "avatarHue": 30,
+      "enrolled": true,
+      "faceEnrolled": false,
+      "faceTemplate": null,
+      "createdAt": "2026-12-16T08:10:16.392Z"
+    },
+    {
+      "id": "u_141d957ad38b",
+      "name": "sravan",
+      "fullName": "sravan",
+      "email": "sravan@mail.edu",
+      "passwordHash": "8f15d7137f11f5a99d23a2be9a384303:03d236da69875fc745cf2e9ad087068f046342b0ccb43d36f063c2f427e1bca9e5663dbb32f799e099c3b12f240ff48563a70c3d7f97ec2dc3ad1a95128951ff",
+      "role": "admin",
+      "avatarHue": 333,
+      "enrolled": true,
+      "faceEnrolled": false,
+      "faceTemplate": null,
+      "createdAt": "2026-12-16T08:16:23.656Z"
+    },
+    {
+      "id": "u_71e3e55f083b",
+      "name": "sravan",
+      "fullName": "sravan",
+      "email": "sravan1@gmail.com",
+      "passwordHash": "28b44834bfca89f205f42d142908fcf4:577faeac7dfb7fd1ded160d745aed12d4006b2958c853036c40a453c693068dc646f9f44fd19d6dc4f6f244ba74f3f2b99a1f47ac4e568c92fc2dde46b0471c8",
+      "role": "student",
+      "studentId": "NG-2026-011",
+      "avatarHue": 305,
+      "enrolled": true,
+      "faceEnrolled": false,
+      "faceTemplate": null,
+      "createdAt": "2026-12-17T04:53:02.569Z"
+    },
+    {
+      "id": "u_75f87351af0d",
+      "name": "sravan2",
+      "fullName": "sravan2",
+      "email": "sravan2@gmail.com",
+      "passwordHash": "123bcf0ca48a0cee165a6edbf9009f7c:53278f90ffc87ae9d735b483cf125538c4de7a2db7f5d44642c4bfa3ba6a7e0e55a4c6eb0d8f245dcbe95b5f6239e189a2eb98d76d084b63d3591ff4fadcd1f9",
+      "role": "teacher",
+      "avatarHue": 150,
+      "enrolled": true,
+      "faceEnrolled": false,
+      "faceTemplate": null,
+      "createdAt": "2026-12-17T15:15:11.204Z"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "s_ai101",
+      "code": "AI-101-A",
+      "title": "Introduction to Artificial Intelligence",
+      "subject": "Artificial Intelligence",
+      "hostId": "u_teacher",
+      "hostName": "Prof. Arjun Mehta",
+      "date": "2026-12-15",
+      "startTime": "10:00",
+      "durationMin": 60,
+      "status": "ended",
+      "roster": [],
+      "createdAt": "2026-12-15T09:34:24.271Z"
+    },
+    {
+      "id": "s_cs201",
+      "code": "CS-201-B",
+      "title": "Data Structures & Algorithms Lab",
+      "subject": "Computer Science",
+      "hostId": "u_teacher",
+      "hostName": "Prof. Arjun Mehta",
+      "date": "2026-12-15",
+      "startTime": "13:00",
+      "durationMin": 90,
+      "status": "ended",
+      "roster": [
+        "u_aisha",
+        "u_rohan",
+        "u_sneha",
+        "u_diya"
+      ],
+      "createdAt": "2026-12-15T09:34:24.271Z"
+    },
+    {
+      "id": "s_math",
+      "code": "MATH-301",
+      "title": "Discrete Mathematics — Graph Theory",
+      "subject": "Mathematics",
+      "hostId": "u_admin",
+      "hostName": "Dr. Mira Sharma",
+      "date": "2026-12-15",
+      "startTime": "15:30",
+      "durationMin": 45,
+      "status": "scheduled",
+      "roster": [
+        "u_rohan",
+        "u_kabir",
+        "u_vikram"
+      ],
+      "createdAt": "2026-12-15T09:34:24.271Z"
+    },
+    {
+      "id": "s_331368d5d6d1",
+      "code": "CIVI-539",
+      "title": "civils intro",
+      "subject": "civils",
+      "hostId": "u_teacher",
+      "hostName": "Prof. Arjun Mehta",
+      "date": "2026-12-20",
+      "startTime": "10:00",
+      "durationMin": 60,
+      "status": "ended",
+      "roster": [
+        "u_aisha",
+        "u_rohan",
+        "u_sneha",
+        "u_kabir",
+        "u_diya",
+        "u_vikram",
+        "u_pending",
+        "u_09e586e4bae7",
+        "u_6b88cfb52535",
+        "u_71e3e55f083b"
+      ],
+      "createdAt": "2026-12-17T09:54:15.320Z"
+    }
+  ],
+  "attendance": [
+    {
+      "id": "att_seed1",
+      "sessionId": "s_ai101",
+      "userId": "u_aisha",
+      "name": "Aisha Khan",
+      "studentId": "NG-2026-001",
+      "method": "face",
+      "confidence": 97.4,
+      "status": "present",
+      "markedAt": "2026-12-15T09:34:24.271Z"
+    },
+    {
+      "id": "att_seed2",
+      "sessionId": "s_ai101",
+      "userId": "u_rohan",
+      "name": "Rohan Patel",
+      "studentId": "NG-2026-002",
+      "method": "face",
+      "confidence": 94.1,
+      "status": "present",
+      "markedAt": "2026-12-15T09:34:24.271Z"
+    },
+    {
+      "id": "att_seed3",
+      "sessionId": "s_ai101",
+      "userId": "u_sneha",
+      "name": "Sneha Reddy",
+      "studentId": "NG-2026-003",
+      "method": "manual",
+      "confidence": 100,
+      "status": "present",
+      "markedAt": "2026-12-15T09:50:29.329Z"
+    },
+    {
+      "id": "att_84c047fadcf6",
+      "sessionId": "s_ai101",
+      "userId": "u_diya",
+      "name": "Diya Nair",
+      "studentId": "NG-2026-005",
+      "method": "face",
+      "confidence": 95.3,
+      "status": "present",
+      "markedAt": "2026-12-15T09:49:41.692Z"
+    },
+    {
+      "id": "att_18beb5bd88b5",
+      "sessionId": "s_ai101",
+      "userId": "u_vikram",
+      "name": "Vikram Joshi",
+      "studentId": "NG-2026-006",
+      "method": "face",
+      "confidence": 98.1,
+      "status": "present",
+      "markedAt": "2026-12-15T09:50:54.881Z"
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg_103a42de50f4",
+      "sessionId": "s_cs201",
+      "authorId": "u_aisha",
+      "authorName": "Aisha Khan",
+      "authorRole": "student",
+      "text": "hi",
+      "channel": "chat",
+      "kind": "message",
+      "analysis": {
+        "risk": 0,
+        "level": "safe",
+        "category": "Safe",
+        "matched": [],
+        "sentiment": 0,
+        "isQuestion": false,
+        "spam": false,
+        "action": "allow",
+        "explanation": "No policy violations detected."
+      },
+      "flagged": null,
+      "hidden": false,
+      "reactions": {
+        "❤️": [
+          "u_aisha",
+          "u_teacher"
+        ],
+        "👍": [
+          "u_aisha",
+          "u_teacher"
+        ]
+      },
+      "createdAt": "2026-12-16T08:11:21.223Z"
+    },
+    {
+      "id": "msg_363c74610349",
+      "sessionId": "s_cs201",
+      "authorId": "u_teacher",
+      "authorName": "Prof. Arjun Mehta",
+      "authorRole": "teacher",
+      "text": "hi",
+      "channel": "chat",
+      "kind": "message",
+      "analysis": {
+        "risk": 0,
+        "level": "safe",
+        "category": "Safe",
+        "matched": [],
+        "sentiment": 0,
+        "isQuestion": false,
+        "spam": false,
+        "action": "allow",
+        "explanation": "No policy violations detected."
+      },
+      "flagged": null,
+      "hidden": false,
+      "reactions": {},
+      "createdAt": "2026-12-17T09:14:17.515Z"
+    },
+    {
+      "id": "msg_997045c8e2df",
+      "sessionId": "s_cs201",
+      "authorId": "u_teacher",
+      "authorName": "Prof. Arjun Mehta",
+      "authorRole": "teacher",
+      "text": "how are you",
+      "channel": "chat",
+      "kind": "message",
+      "analysis": {
+        "risk": 0,
+        "level": "safe",
+        "category": "Safe",
+        "matched": [],
+        "sentiment": 0,
+        "isQuestion": true,
+        "spam": false,
+        "action": "allow",
+        "explanation": "No policy violations detected."
+      },
+      "flagged": null,
+      "hidden": false,
+      "reactions": {
+        "❤️": [
+          "u_teacher"
+        ],
+        "👍": [
+          "u_teacher"
+        ]
+      },
+      "createdAt": "2026-12-17T09:14:30.230Z"
+    },
+    {
+      "id": "msg_e00129f3d08d",
+      "sessionId": "s_ai101",
+      "authorId": "u_teacher",
+      "authorName": "Prof. Arjun Mehta",
+      "authorRole": "teacher",
+      "text": "fuck of",
+      "channel": "chat",
+      "kind": "message",
+      "analysis": {
+        "risk": 12,
+        "level": "safe",
+        "category": "Safe",
+        "matched": [
+          "fuck"
+        ],
+        "sentiment": -0.33,
+        "isQuestion": false,
+        "spam": false,
+        "action": "allow",
+        "explanation": "Profanity detected (1)"
+      },
+      "flagged": null,
+      "hidden": false,
+      "reactions": {},
+      "createdAt": "2026-12-17T09:25:30.192Z"
+    }
+  ],
+  "violations": [],
+  "actions": [
+    {
+      "id": "act_50279f037180",
+      "violationId": null,
+      "sessionId": "s_ai101",
+      "userId": "u_vikram",
+      "userName": "Vikram Joshi",
+      "action": "remove",
+      "note": "",
+      "by": "Dr. Mira Sharma",
+      "at": "2026-12-17T08:55:27.473Z"
+    },
+    {
+      "id": "act_3b2f953f6c26",
+      "violationId": null,
+      "sessionId": "s_ai101",
+      "userId": "u_diya",
+      "userName": "Diya Nair",
+      "action": "remove",
+      "note": "",
+      "by": "Dr. Mira Sharma",
+      "at": "2026-12-17T08:55:26.610Z"
+    },
+    {
+      "id": "act_72854f2c5823",
+      "violationId": null,
+      "sessionId": "s_ai101",
+      "userId": "u_kabir",
+      "userName": "Kabir Singh",
+      "action": "remove",
+      "note": "",
+      "by": "Dr. Mira Sharma",
+      "at": "2026-12-17T08:55:26.137Z"
+    },
+    {
+      "id": "act_d589d5b303bf",
+      "violationId": null,
+      "sessionId": "s_ai101",
+      "userId": "u_sneha",
+      "userName": "Sneha Reddy",
+      "action": "remove",
+      "note": "",
+      "by": "Dr. Mira Sharma",
+      "at": "2026-12-17T08:55:25.930Z"
+    },
+    {
+      "id": "act_092cd7dfd168",
+      "violationId": null,
+      "sessionId": "s_ai101",
+      "userId": "u_rohan",
+      "userName": "Rohan Patel",
+      "action": "remove",
+      "note": "",
+      "by": "Dr. Mira Sharma",
+      "at": "2026-12-17T08:55:25.266Z"
+    },
+    {
+      "id": "act_3813fa4db540",
+      "violationId": null,
+      "sessionId": "s_ai101",
+      "userId": "u_aisha",
+      "userName": "Aisha Khan",
+      "action": "remove",
+      "note": "",
+      "by": "Dr. Mira Sharma",
+      "at": "2026-12-17T08:55:24.071Z"
+    }
+  ],
+  "audits": [
+    {
+      "id": "audit_0a54102c2e60",
+      "type": "login",
+      "actor": "sravan1@gmail.com",
+      "detail": "sravan signed in",
+      "meta": {},
+      "at": "2026-12-19T08:39:07.409Z"
+    },
+    {
+      "id": "audit_e1061df84bef",
+      "type": "login",
+      "actor": "teacher@nextgen.edu",
+      "detail": "Prof. Arjun Mehta signed in",
+      "meta": {},
+      "at": "2026-12-19T08:38:18.092Z"
+    },
+    {
+      "id": "audit_57ca3af72be5",
+      "type": "login",
+      "actor": "teacher@nextgen.edu",
+      "detail": "Prof. Arjun Mehta signed in",
+      "meta": {},
+      "at": "2026-12-19T05:37:08.993Z"
+    },
+    {
+      "id": "audit_db30affd3376",
+      "type": "login",
+      "actor": "admin@nextgen.edu",
+      "detail": "Dr. Mira Sharma signed in",
+      "meta": {},
+      "at": "2026-12-19T05:36:48.905Z"
+    },
+    {
+      "id": "audit_eb238386df7c",
+      "type": "login",
+      "actor": "aisha@nextgen.edu",
+      "detail": "Aisha Khan signed in",
+      "meta": {},
+      "at": "2026-12-19T04:03:15.371Z"
+    },
+    {
+      "id": "audit_021586f2285e",
+      "type": "login",
+      "actor": "aisha@nextgen.edu",
+      "detail": "Aisha Khan signed in",
+      "meta": {},
+      "at": "2026-12-18T09:58:58.153Z"
+    },
+    {
+      "id": "audit_75fa6967ba1c",
+      "type": "login",
+      "actor": "kabir@nextgen.edu",
+      "detail": "Kabir Singh signed in",
+      "meta": {},
+      "at": "2026-12-18T07:09:24.099Z"
+    },
+    {
+      "id": "audit_0cfe7f68319f",
+      "type": "login",
+      "actor": "admin@nextgen.edu",
+      "detail": "Dr. Mira Sharma signed in",
+      "meta": {},
+      "at": "2026-12-18T07:08:56.859Z"
+    },
+    {
+      "id": "audit_0367baa616eb",
+      "type": "login",
+      "actor": "aisha@nextgen.edu",
+      "detail": "Aisha Khan signed in",
+      "meta": {},
+      "at": "2026-12-17T15:55:32.424Z"
+    },
+    {
+      "id": "audit_172f29341b43",
+      "type": "login",
+      "actor": "teacher@nextgen.edu",
+      "detail": "Prof. Arjun Mehta signed in",
+      "meta": {},
+      "at": "2026-12-17T15:35:19.882Z"
+    },
+    {
+      "id": "audit_b265c3bac0cb",
+      "type": "login",
+      "actor": "kabir@nextgen.edu",
+      "detail": "Kabir Singh signed in",
+      "meta": {},
+      "at": "2026-12-17T15:35:05.910Z"
+    },
+    {
+      "id": "audit_2e834a1baaba",
+      "type": "login",
+      "actor": "aisha@nextgen.edu",
+      "detail": "Aisha Khan signed in",
+      "meta": {},
+      "at": "2026-12-17T15:34:00.848Z"
+    },
+    {
+      "id": "audit_057f5b43086d",
+      "type": "login",
+      "actor": "teacher@nextgen.edu",
+      "detail": "Prof. Arjun Mehta signed in",
+      "meta": {},
+      "at": "2026-12-17T15:33:04.551Z"
+    },
+    {
+      "id": "audit_fda096cefaf3",
+      "type": "login",
+      "actor": "aisha@nextgen.edu",
+      "detail": "Aisha Khan signed in",
+      "meta": {},
+      "at": "2026-12-17T15:23:27.770Z"
+    },
+    {
+      "id": "audit_d80e40eaccea",
+      "type": "approve",
+      "actor": "admin@nextgen.edu",
+      "detail": "Approved sravan2 (sravan2@gmail.com)",
+      "meta": {},
+      "at": "2026-12-17T15:15:23.577Z"
+    },
+    {
+      "id": "audit_6dde4b7a0acf",
+      "type": "login",
+      "actor": "admin@nextgen.edu",
+      "detail": "Dr. Mira Sharma signed in",
+      "meta": {},
+      "at": "2026-12-17T15:15:16.830Z"
+    },
+    {
+      "id": "audit_90dbac56c6cd",
+      "type": "register",
+      "actor": "sravan2@gmail.com",
+      "detail": "sravan2 registered (teacher) — awaiting approval",
+      "meta": {},
+      "at": "2026-12-17T15:15:11.205Z"
+    },
+    {
+      "id": "audit_38e4e71a8c69",
+      "type": "login",
+      "actor": "admin@nextgen.edu",
+      "detail": "Dr. Mira Sharma signed in",
+      "meta": {},
+      "at": "2026-12-17T15:13:02.037Z"
+    },
+    {
+      "id": "audit_4746a21f5c0b",
+      "type": "login",
+      "actor": "sravan1@gmail.com",
+      "detail": "sravan signed in",
+      "meta": {},
+      "at": "2026-12-17T15:10:21.824Z"
+    },
+    {
+      "id": "audit_5cd6a0461c85",
+      "type": "login_failed",
+      "actor": "sravan@gmail.com",
+      "detail": "Failed login attempt",
+      "meta": {},
+      "at": "2026-12-17T15:10:13.981Z"
+    },
+    {
+      "id": "audit_8ed4f1e0831b",
+      "type": "login_failed",
+      "actor": "sravan@gmail.com",
+      "detail": "Failed login attempt",
+      "meta": {},
+      "at": "2026-12-17T15:10:02.754Z"
+    },
+    {
+      "id": "audit_0a00e68a13c2",
+      "type": "session_end",
+      "actor": "teacher@nextgen.edu",
+      "detail": "Ended \"civils intro (CIVI-539)\"",
+      "meta": {},
+      "at": "2026-12-17T09:55:56.538Z"
+    },
+    {
+      "id": "audit_eddc5d846d2b",
+      "type": "session_start",
+      "actor": "teacher@nextgen.edu",
+      "detail": "Started \"civils intro (CIVI-539)\"",
+      "meta": {},
+      "at": "2026-12-17T09:54:54.221Z"
+    },
+    {
+      "id": "audit_519f4d8b387e",
+      "type": "session_create",
+      "actor": "teacher@nextgen.edu",
+      "detail": "Created session \"civils intro\"",
+      "meta": {},
+      "at": "2026-12-17T09:54:15.322Z"
+    },
+    {
+      "id": "audit_c90445725e30",
+      "type": "login",
+      "actor": "teacher@nextgen.edu",
+      "detail": "Prof. Arjun Mehta signed in",
+      "meta": {},
+      "at": "2026-12-17T09:24:25.848Z"
+    },
+    {
+      "id": "audit_9d1c844ee3d8",
+      "type": "login",
+      "actor": "aisha@nextgen.edu",
+      "detail": "Aisha Khan signed in",
+      "meta": {},
+      "at": "2026-12-17T09:20:12.898Z"
+    },
+    {
+      "id": "audit_060620b28923",
+      "type": "login",
+      "actor": "teacher@nextgen.edu",
+      "detail": "Prof. Arjun Mehta signed in",
+      "meta": {},
+      "at": "2026-12-17T09:16:50.570Z"
+    },
+    {
+      "id": "audit_b053b8b6a5ee",
+      "type": "login",
+      "actor": "admin@nextgen.edu",
+      "detail": "Dr. Mira Sharma signed in",
+      "meta": {},
+      "at": "2026-12-17T09:16:25.941Z"
+    },
+    {
+      "id": "audit_bd363b78a090",
+      "type": "login",
+      "actor": "aisha@nextgen.edu",
+      "detail": "Aisha Khan signed in",
+      "meta": {},
+      "at": "2026-12-17T09:15:28.797Z"
+    },
+    {
+      "id": "audit_c399a588eb15",
+      "type": "login",
+      "actor": "teacher@nextgen.edu",
+      "detail": "Prof. Arjun Mehta signed in",
+      "meta": {},
+      "at": "2026-12-17T09:13:46.844Z"
+    },
+    {
+      "id": "audit_3be378633123",
+      "type": "login",
+      "actor": "admin@nextgen.edu",
+      "detail": "Dr. Mira Sharma signed in",
+      "meta": {},
+      "at": "2026-12-17T09:13:19.373Z"
+    },
+    {
+      "id": "audit_e8ff753b22e5",
+      "type": "moderation",
+      "actor": "admin@nextgen.edu",
+      "detail": "REMOVE → Vikram Joshi",
+      "meta": {},
+      "at": "2026-12-17T08:55:27.475Z"
+    },
+    {
+      "id": "audit_38b3e60d7915",
+      "type": "moderation",
+      "actor": "admin@nextgen.edu",
+      "detail": "REMOVE → Diya Nair",
+      "meta": {},
+      "at": "2026-12-17T08:55:26.612Z"
+    },
+    {
+      "id": "audit_fd2389bfa770",
+      "type": "moderation",
+      "actor": "admin@nextgen.edu",
+      "detail": "REMOVE → Kabir Singh",
+      "meta": {},
+      "at": "2026-12-17T08:55:26.139Z"
+    },
+    {
+      "id": "audit_77ab189c6188",
+      "type": "moderation",
+      "actor": "admin@nextgen.edu",
+      "detail": "REMOVE → Sneha Reddy",
+      "meta": {},
+      "at": "2026-12-17T08:55:25.931Z"
+    },
+    {
+      "id": "audit_d985671811e3",
+      "type": "moderation",
+      "actor": "admin@nextgen.edu",
+      "detail": "REMOVE → Rohan Patel",
+      "meta": {},
+      "at": "2026-12-17T08:55:25.267Z"
+    },
+    {
+      "id": "audit_71b04442dd89",
+      "type": "moderation",
+      "actor": "admin@nextgen.edu",
+      "detail": "REMOVE → Aisha Khan",
+      "meta": {},
+      "at": "2026-12-17T08:55:24.073Z"
+    },
+    {
+      "id": "audit_4bb066ab8223",
+      "type": "login",
+      "actor": "admin@nextgen.edu",
+      "detail": "Dr. Mira Sharma signed in",
+      "meta": {},
+      "at": "2026-12-17T08:54:59.049Z"
+    },
+    {
+      "id": "audit_62503becd493",
+      "type": "login",
+      "actor": "kabir@nextgen.edu",
+      "detail": "Kabir Singh signed in",
+      "meta": {},
+      "at": "2026-12-17T08:52:44.705Z"
+    },
+    {
+      "id": "audit_ec051ad37d54",
+      "type": "login",
+      "actor": "admin@nextgen.edu",
+      "detail": "Dr. Mira Sharma signed in",
+      "meta": {},
+      "at": "2026-12-17T08:46:09.285Z"
+    },
+    {
+      "id": "audit_d1100e27e08e",
+      "type": "login",
+      "actor": "sravan1@gmail.com",
+      "detail": "sravan signed in",
+      "meta": {},
+      "at": "2026-12-17T04:54:10.741Z"
+    },
+    {
+      "id": "audit_eb8112464355",
+      "type": "approve",
+      "actor": "admin@nextgen.edu",
+      "detail": "Approved sravan (sravan1@gmail.com)",
+      "meta": {},
+      "at": "2026-12-17T04:53:30.175Z"
+    },
+    {
+      "id": "audit_8dde9833c4f7",
+      "type": "login",
+      "actor": "admin@nextgen.edu",
+      "detail": "Dr. Mira Sharma signed in",
+      "meta": {},
+      "at": "2026-12-17T04:53:21.725Z"
+    },
+    {
+      "id": "audit_efc1e7d54b4e",
+      "type": "register",
+      "actor": "sravan1@gmail.com",
+      "detail": "sravan registered (student) — awaiting approval",
+      "meta": {},
+      "at": "2026-12-17T04:53:02.570Z"
+    },
+    {
+      "id": "audit_de296079c710",
+      "type": "login",
+      "actor": "teacher@nextgen.edu",
+      "detail": "Prof. Arjun Mehta signed in",
+      "meta": {},
+      "at": "2026-12-17T04:51:06.119Z"
+    },
+    {
+      "id": "audit_6d577cea885d",
+      "type": "login",
+      "actor": "admin@nextgen.edu",
+      "detail": "Dr. Mira Sharma signed in",
+      "meta": {},
+      "at": "2026-12-16T15:32:08.502Z"
+    },
+    {
+      "id": "audit_013f18487d55",
+      "type": "login",
+      "actor": "aisha@nextgen.edu",
+      "detail": "Aisha Khan signed in",
+      "meta": {},
+      "at": "2026-12-16T15:31:44.043Z"
+    },
+    {
+      "id": "audit_38ef12fb1c07",
+      "type": "login",
+      "actor": "teacher@nextgen.edu",
+      "detail": "Prof. Arjun Mehta signed in",
+      "meta": {},
+      "at": "2026-12-16T15:31:08.685Z"
+    },
+    {
+      "id": "audit_f730b49df3d0",
+      "type": "login",
+      "actor": "admin@nextgen.edu",
+      "detail": "Dr. Mira Sharma signed in",
+      "meta": {},
+      "at": "2026-12-16T15:30:53.413Z"
+    },
+    {
+      "id": "audit_1489848b5d69",
+      "type": "approve",
+      "actor": "sravan@mail.edu",
+      "detail": "Approved sravan (sravan@gmail.com)",
+      "meta": {},
+      "at": "2026-12-16T08:17:12.875Z"
+    },
+    {
+      "id": "audit_aeb99c96c117",
+      "type": "approve",
+      "actor": "sravan@mail.edu",
+      "detail": "Approved t5tdddftrf (you@mail.edu)",
+      "meta": {},
+      "at": "2026-12-16T08:17:11.042Z"
+    },
+    {
+      "id": "audit_997408093aa3",
+      "type": "register",
+      "actor": "sravan@mail.edu",
+      "detail": "sravan registered (admin) — awaiting approval",
+      "meta": {},
+      "at": "2026-12-16T08:16:23.656Z"
+    },
+    {
+      "id": "audit_84d27fbf0d13",
+      "type": "login",
+      "actor": "aisha@nextgen.edu",
+      "detail": "Aisha Khan signed in",
+      "meta": {},
+      "at": "2026-12-16T08:10:26.748Z"
+    },
+    {
+      "id": "audit_bf78be9adcb0",
+      "type": "register",
+      "actor": "you@mail.edu",
+      "detail": "t5tdddftrf registered (student) — awaiting approval",
+      "meta": {},
+      "at": "2026-12-16T08:10:16.393Z"
+    },
+    {
+      "id": "audit_462652dc370f",
+      "type": "login_failed",
+      "actor": "you@mail.edu",
+      "detail": "Failed login attempt",
+      "meta": {},
+      "at": "2026-12-16T08:01:39.423Z"
+    },
+    {
+      "id": "audit_56897d74b616",
+      "type": "login_failed",
+      "actor": "you@mail.edu",
+      "detail": "Failed login attempt",
+      "meta": {},
+      "at": "2026-12-16T08:01:39.217Z"
+    },
+    {
+      "id": "audit_fa6eee83f202",
+      "type": "login_failed",
+      "actor": "you@mail.edu",
+      "detail": "Failed login attempt",
+      "meta": {},
+      "at": "2026-12-16T08:01:39.090Z"
+    },
+    {
+      "id": "audit_2cee6cc29634",
+      "type": "login_failed",
+      "actor": "you@mail.edu",
+      "detail": "Failed login attempt",
+      "meta": {},
+      "at": "2026-12-16T08:01:38.939Z"
+    },
+    {
+      "id": "audit_b9132e93daf5",
+      "type": "login_failed",
+      "actor": "you@mail.edu",
+      "detail": "Failed login attempt",
+      "meta": {},
+      "at": "2026-12-16T08:01:38.791Z"
+    },
+    {
+      "id": "audit_e76151d20dd9",
+      "type": "login_failed",
+      "actor": "you@mail.edu",
+      "detail": "Failed login attempt",
+      "meta": {},
+      "at": "2026-12-16T08:01:38.643Z"
+    },
+    {
+      "id": "audit_af13dd501a7b",
+      "type": "login_failed",
+      "actor": "you@mail.edu",
+      "detail": "Failed login attempt",
+      "meta": {},
+      "at": "2026-12-16T08:01:38.459Z"
+    },
+    {
+      "id": "audit_9dc02d724110",
+      "type": "login_failed",
+      "actor": "you@mail.edu",
+      "detail": "Failed login attempt",
+      "meta": {},
+      "at": "2026-12-16T08:01:37.658Z"
+    },
+    {
+      "id": "audit_ab598255be3a",
+      "type": "login_failed",
+      "actor": "you@mail.edu",
+      "detail": "Failed login attempt",
+      "meta": {},
+      "at": "2026-12-16T08:01:33.834Z"
+    },
+    {
+      "id": "audit_920a6c5ecd73",
+      "type": "session_end",
+      "actor": "teacher@nextgen.edu",
+      "detail": "Ended \"Data Structures & Algorithms Lab (CS-201-B)\"",
+      "meta": {},
+      "at": "2026-12-16T06:58:26.406Z"
+    },
+    {
+      "id": "audit_1d7cc77da99c",
+      "type": "session_start",
+      "actor": "teacher@nextgen.edu",
+      "detail": "Started \"Data Structures & Algorithms Lab (CS-201-B)\"",
+      "meta": {},
+      "at": "2026-12-16T06:58:24.535Z"
+    },
+    {
+      "id": "audit_b24c9c98ad90",
+      "type": "login",
+      "actor": "teacher@nextgen.edu",
+      "detail": "Prof. Arjun Mehta signed in",
+      "meta": {},
+      "at": "2026-12-16T06:12:19.057Z"
+    },
+    {
+      "id": "audit_862c451172ff",
+      "type": "register",
+      "actor": "sravan@gmail.com",
+      "detail": "sravan registered (student) — awaiting approval",
+      "meta": {},
+      "at": "2026-12-16T06:12:11.132Z"
+    },
+    {
+      "id": "audit_6b9de1ee21af",
+      "type": "session_end",
+      "actor": "admin@nextgen.edu",
+      "detail": "Ended \"Introduction to Artificial Intelligence (AI-101-A)\"",
+      "meta": {},
+      "at": "2026-12-15T10:09:40.492Z"
+    },
+    {
+      "id": "audit_d8811026c983",
+      "type": "attendance_face",
+      "actor": "admin@nextgen.edu",
+      "detail": "Face attendance: Vikram Joshi (98.1%) in AI-101-A",
+      "meta": {},
+      "at": "2026-12-15T09:50:54.881Z"
+    },
+    {
+      "id": "audit_2e2b27cd62d1",
+      "type": "attendance_manual",
+      "actor": "admin@nextgen.edu",
+      "detail": "Manual attendance: Sneha Reddy → present in AI-101-A",
+      "meta": {},
+      "at": "2026-12-15T09:50:29.329Z"
+    },
+    {
+      "id": "audit_d6fb3a6dde99",
+      "type": "attendance_manual",
+      "actor": "admin@nextgen.edu",
+      "detail": "Manual attendance: Sneha Reddy → absent in AI-101-A",
+      "meta": {},
+      "at": "2026-12-15T09:50:26.726Z"
+    },
+    {
+      "id": "audit_c6bef8482e53",
+      "type": "attendance_face",
+      "actor": "admin@nextgen.edu",
+      "detail": "Face attendance: Diya Nair (95.3%) in AI-101-A",
+      "meta": {},
+      "at": "2026-12-15T09:49:41.693Z"
+    },
+    {
+      "id": "audit_7c4f2b1ca955",
+      "type": "session_start",
+      "actor": "admin@nextgen.edu",
+      "detail": "Started \"Introduction to Artificial Intelligence (AI-101-A)\"",
+      "meta": {},
+      "at": "2026-12-15T09:49:10.742Z"
+    },
+    {
+      "id": "audit_f2136fe2514c",
+      "type": "login",
+      "actor": "admin@nextgen.edu",
+      "detail": "Dr. Mira Sharma signed in",
+      "meta": {},
+      "at": "2026-12-15T09:48:19.109Z"
+    },
+    {
+      "id": "audit_817803a6c730",
+      "type": "approve",
+      "actor": "admin@nextgen.edu",
+      "detail": "Approved Priya Verma (priya@nextgen.edu)",
+      "meta": {},
+      "at": "2026-12-15T09:34:29.263Z"
+    },
+    {
+      "id": "audit_1e6f0fb48bd0",
+      "type": "login",
+      "actor": "admin@nextgen.edu",
+      "detail": "Dr. Mira Sharma signed in",
+      "meta": {},
+      "at": "2026-12-15T09:34:24.643Z"
+    }
+  ],
+  "reports": [],
+  "counters": {
+    "studentSeq": 13
+  }
+}
